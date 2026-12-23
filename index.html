@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anay Kumar | Interior Design Portfolio</title>
+<meta name="claude:search" content="An interior design portfolio by Anay Kumar. Visitors browse residential, styling, 3D design, redesign and college projects, shown with image spaces and short role descriptions.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#1c2925;--mute:#56645f;--slot:#eceeec;--accent:#7a2e3a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Instrument Sans',system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding:20px 0}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--accent)}
+h1,h2,h3,nav b{font-weight:600}
+h1{font-size:clamp(2.2rem,5.5vw,3.75rem);line-height:1.1;letter-spacing:-.01em;margin:48px 0 16px;max-width:12ch}
+h2{font-size:1.8rem;color:var(--accent);margin:80px 0 24px}
+h3{margin:12px 0 2px;font-size:1.25rem}
+p{margin:0;max-width:60ch;color:var(--mute)}
+.slot{background:var(--slot);color:var(--ink);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:12px}
+.hero{aspect-ratio:16/8;margin-top:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px 24px}
+footer{margin-top:80px;padding:32px 0;border-top:1px solid var(--slot)}
+h1,h2,h3,nav b{font-family:'Newsreader',Georgia,serif;font-optical-sizing:auto}
+h1{font-weight:300;font-size:clamp(2.6rem,7vw,5rem);line-height:1.04;letter-spacing:-.02em;margin:72px 0 24px;text-wrap:balance}
+h1+p{font-size:1.125rem;max-width:52ch}
+h2{font-weight:300;font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:112px 0 32px}
+h3{font-weight:400;font-size:1.45rem;line-height:1.25;margin:18px 0 4px}
+nav{align-items:baseline;gap:28px;font-size:.95rem;border-bottom:1px solid var(--slot)}
+nav b{font-weight:400;font-size:1.7rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+body{overflow-x:clip}
+.hero{position:relative;width:100vw;height:min(72vh,760px);margin:64px calc(50% - 50vw) 0;overflow:hidden;background:#f5f2ed}
+.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 54%}
+.hero-caption{position:absolute;right:18px;bottom:14px;margin:0;padding:4px 7px;background:rgba(255,255,255,.72);color:#29332f;font-size:.68rem;line-height:1.3;letter-spacing:.04em}
+.grid{grid-template-columns:1fr;gap:72px}
+article{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr auto auto;column-gap:40px}
+article .slot{grid-column:1;grid-row:1/4;aspect-ratio:3/2}
+article h3,article p{grid-column:2}
+article h3{grid-row:2;margin:0 0 8px}
+article p{grid-row:3}
+article:nth-child(even){grid-template-columns:1fr 2fr}
+article:nth-child(even) .slot{grid-column:2}
+article:nth-child(even) h3,article:nth-child(even) p{grid-column:1}
+.project-gallery{grid-column:1;grid-row:1/4;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.project-gallery img{display:block;width:100%;height:auto;min-height:0;aspect-ratio:auto;object-fit:contain;background:#f5f4f1}
+.project-gallery img:first-child{grid-column:1/-1;aspect-ratio:auto}
+.project-gallery img.plan{object-fit:contain;background:#f5f4f1}
+article:has(.project-gallery){grid-template-rows:auto auto auto}
+article:has(.project-gallery) h3{grid-row:1;align-self:end}
+article:has(.project-gallery) p{grid-row:2}
+article:nth-child(even) .project-gallery{grid-column:2}
+@media(max-width:720px){.project-gallery{margin-bottom:16px}.project-gallery img{min-height:110px}}
+@media(max-width:720px){article,article:nth-child(even){display:block}article h3{margin-top:16px}}
+.about{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:start;margin-top:112px}
+.about h2{margin:0 0 20px}
+.about h3{margin-top:32px}
+.photo{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+@media(max-width:720px){.about{grid-template-columns:1fr}.photo{max-width:320px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav id="top"><b><a href="#top">Anay Kumar</a></b><a href="#homes">My Work</a><a href="#about">About</a></nav>
+<h1>Interiors, from idea to site.</h1>
+<p>I’m Anay Kumar, an interior designer based in Delhi. I work across styling, 3D design, site management and construction documentation.</p>
+<div class="hero"><img src="assets/anay-primary-hero-render.png" alt="Architectural render of a contemporary residential building and pool at golden hour" fetchpriority="high"><p class="hero-caption">Eldeco by the Greens · Sector 150, Noida</p></div>
+
+<h2 id="homes">Homes and styling</h2>
+<div class="grid">
+<article><div class="project-gallery" aria-label="Laxmi Niwas, Munirka floor plan and site photographs"><img src="assets/laxmi-niwas-floor-plan.png" alt="Furniture layout floor plan for Laxmi Niwas, Munirka" loading="lazy"><img src="assets/laxmi-niwas-site-1.png" alt="Site photograph of a room under construction at Laxmi Niwas" loading="lazy"><img src="assets/laxmi-niwas-site-2.png" alt="Site photograph of the kitchen and interior work at Laxmi Niwas" loading="lazy"><img src="assets/laxmi-niwas-site-3.png" alt="Site photograph of a patterned wall and ceiling detail at Laxmi Niwas" loading="lazy"><img src="assets/laxmi-niwas-site-4.png" alt="Site photograph of a finished room at Laxmi Niwas" loading="lazy"><img src="assets/laxmi-niwas-site-5.png" alt="Site photograph of custom cabinetry at Laxmi Niwas" loading="lazy"></div><h3>Laxmi Niwas, Munirka</h3><p>I helped with site handling, assisted in client meetings, coordinated labour and shared design suggestions.</p></article>
+<article><div class="project-gallery" aria-label="Ministry of External Affairs apartment site photographs"><img src="assets/mea-apartments-site-1.png" alt="Interior site photograph from a Ministry of External Affairs apartment" loading="lazy"><img src="assets/mea-apartments-site-2.png" alt="Apartment interior cabinetry and ongoing site work" loading="lazy"><img src="assets/mea-apartments-site-3.png" alt="Apartment cabinetry and wall finish during site work" loading="lazy"><img src="assets/mea-apartments-site-4.png" alt="Apartment room and joinery during site work" loading="lazy"><img src="assets/mea-apartments-site-5.png" alt="Apartment interior and bathroom site photograph" loading="lazy"><img src="assets/mea-apartments-site-6.png" alt="Apartment bedroom and wardrobe site photograph" loading="lazy"></div><h3>MEA Apartments, Noida</h3><p>I assisted with client meetings, on-site labour coordination and site management. I also helped source materials and contributed design suggestions.</p></article>
+<article><div class="project-gallery" aria-label="Karkadooma residential project furniture layout"><img src="assets/karkadooma-moodboard-render.png" alt="Interior direction moodboard for the Karkadooma residence" loading="lazy"><img src="assets/karkadooma-furniture-plan.png" alt="Furniture layout floor plan for the Karkadooma residential project" loading="lazy"></div><h3>Sharad Vihar Residence, Karkadooma</h3><p>I primarily assisted with client meetings and supported the lead designer in developing the floor plan. I also helped source on-site materials and select finishes.</p></article>
+<article><div class="project-gallery" aria-label="Homez and Own interior styling site photographs"><img src="assets/homez-own-site-1.jpg" alt="Living room styling and feature wall at Homez and Own" loading="lazy"><img src="assets/homez-own-site-2.jpg" alt="Homez and Own living room with layered seating and warm finishes" loading="lazy"><img src="assets/homez-own-site-3.jpg" alt="Homez and Own meeting room interior" loading="lazy"><img src="assets/homez-own-site-4.jpg" alt="Homez and Own feature wall and display shelving" loading="lazy"><img src="assets/homez-own-site-5.jpg" alt="Homez and Own office interior with warm wood finishes" loading="lazy"><img src="assets/homez-own-site-6.jpg" alt="Homez and Own patterned feature wall and lounge seating" loading="lazy"></div><h3>Homez and Own</h3><p>I assisted with client meetings, helped style the interiors, sourced decor, shared design suggestions and supported clients throughout the process.</p></article>
+</div>
+
+<h2 id="design">Design and documentation</h2>
+<div class="grid">
+<article><div class="project-gallery" aria-label="Ministry of External Affairs banquet hall renders and proposed floor plan">
+<img src="assets/mea-banquet-view-1.png" alt="Banquet hall render showing round dining tables and a decorative wall mural" loading="lazy">
+<img src="assets/mea-banquet-view-2.png" alt="Banquet hall render showing dining tables, paneled walls and windows" loading="lazy">
+<img src="assets/mea-banquet-view-3.png" alt="Banquet hall render showing the buffet counter and paneled feature wall" loading="lazy">
+<img class="plan" src="assets/mea-banquet-floor-plan.png" alt="Proposed furniture layout floor plan for the banquet hall" loading="lazy"></div><h3>Ministry of External Affairs Banquet Hall</h3><p>I created the complete 3D model for the proposed banquet hall design. I pitched the concept to the Ministry of External Affairs, and the site is currently under construction.</p></article>
+<article><div class="project-gallery" aria-label="Khadi retail store construction management drawings">
+<img src="assets/khadi-proposed-floor-plan.png" alt="Proposed floor plan for the Khadi retail store" loading="lazy">
+<img src="assets/khadi-section-aa.png" alt="Section AA drawing for the Khadi retail store" loading="lazy">
+<img src="assets/khadi-section-bb.png" alt="Section BB drawing for the Khadi retail store" loading="lazy">
+<img src="assets/khadi-lighting-plan.png" alt="Lighting plan for the Khadi retail store" loading="lazy">
+<img src="assets/khadi-door-detail.png" alt="Door detail drawing for the Khadi retail store" loading="lazy">
+<img src="assets/khadi-drawing-schedule.png" alt="Drawing schedule and completion status for the Khadi retail store" loading="lazy"><img src="assets/khadi-bill-of-materials.png" alt="Bill of materials for the Khadi retail store, including component specifications and installation scope" loading="lazy"></div><h3>Khadi, Khan Market</h3><p>This project presents the site schedules and detailed construction drawings for the Khadi retail store at Khan Market. The drawing set includes the proposed furniture layout, sections, lighting plan, door details, bill of materials and drawing schedule.</p></article>
+<article><div class="project-gallery" aria-label="UDIT Learning Resource Centre project boards, drawings and renders"><img src="assets/udit-lrc-renders.png" alt="Interior renders of the UDIT Learning Resource Centre" loading="lazy"><img src="assets/udit-lrc-furniture-plan.png" alt="Furniture layout plan for the Learning Resource Centre" loading="lazy"><img src="assets/udit-lrc-sections.png" alt="Section drawings of the Learning Resource Centre" loading="lazy"><img src="assets/udit-lrc-zoning-board.png" alt="Area programming and zoning board for the Learning Resource Centre" loading="lazy"><img src="assets/udit-lrc-analysis-board.png" alt="User, circulation, sunlight and neighbourhood analysis board for the Learning Resource Centre" loading="lazy"></div><h3>UDIT Learning Resource Centre</h3><p>I designed the Learning Resource Centre at UDIT as a complete college project. I developed the layout and designed the space, supported by case studies and user, site and environmental analysis. I communicated the design through plans, sections, zoning studies and interior visualisations.</p></article>
+</div>
+
+<section id="about" class="about">
+<img class="photo" src="assets/anay-portrait.png" alt="Portrait of Anay Kumar" loading="lazy">
+<div>
+<h2>About me</h2>
+<p>I’m Anay Kumar, an interior designer based in Delhi. I work across residential and commercial projects, from styling and 3D design to site handling and construction documentation.</p>
+<h3>Education</h3>
+<p>I completed my schooling from Birla Vidya Niketan, New Delhi. I’m currently in my third year at UDIT (University of Design Innovation and Technology) in Gurugram, formerly known as IIAD (Indian Institute of Art and Design).</p>
+<h3>Experience</h3>
+<p>After my second year, I completed an internship under Mr. Shubham Aggarwal at TheTimelessTouches, his design firm in Ashram.</p>
+<h3>Software</h3>
+<p>AutoCAD, SketchUp, Escape, D5 Render, Adobe Illustrator, Adobe Photoshop and Adobe InDesign.</p>
+<h3>Other skills</h3>
+<p>Labour handling, site management, material sourcing, hand drafting, rendering, sketching and model making.</p>
+</div>
+</section>
+<footer><p>Contact: <a href="mailto:aanaykumar@outlook.com">aanaykumar@outlook.com</a> · <a href="tel:+919810550054">+91 9810550054</a> · <a href="https://www.linkedin.com/in/anay-k-487227237/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></footer>
+</div>
+</body>
+</html>
